@@ -1,0 +1,11 @@
+zeit;person_id;rolle;aehnlichkeit;referenz;methode;ereignis
+07:55:57;2;wanted;0.69;matteo;Gesicht;erkannt
+07:56:11;2;wanted;0.68;matteo;Gesicht;bestaetigt
+07:56:29;4;wanted;0.69;matteo;Gesicht;erkannt
+07:56:32;4;wanted;0.73;matteo;Gesicht;bestaetigt
+07:56:43;8;wanted;0.64;matteo;Gesicht;erkannt
+07:56:55;8;wanted;0.71;matteo;Gesicht;bestaetigt
+07:57:20;8;citizen;0.54;matteo;Gesicht;erkannt
+07:57:22;8;wanted;0.61;matteo;Gesicht;erkannt
+07:59:11;8;citizen;0.45;matteo;Gesicht;erkannt
+07:59:12;8;wanted;0.63;matteo;Gesicht;erkannt
